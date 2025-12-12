@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title></title>
+</head>
+<style>
+ *{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+ }
+ nav{
+  height: 100px;
+  width: 100vw;
+  background-color: blue;
+  transition: height 1s;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+ }
+ .ri-menu-line{
+  display: none;
+ }
+ .container{
+  height: calc(100vh - 100px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ }
+ form{
+  height: 360px;
+  width: 300px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px 2px#000000;
+  padding-top: 20px;
+  padding-left: 22px;
+ }
+ .fields-container{
+  display: flex;
+  flex-direction: column;
+  margin:15px 0px;
+ }
+ .inputfield{
+  width: 90%;
+  font-size: 20px;
+  outline: none;
+ }
+ #login{
+  font-size: 22px;
+  width: 90%;
+  background-color: #666A94;
+  color: #FFFFFF;
+  border: 0;
+  border-radius: 5px;
+  height: 30px;
+ }
+ :requiredlabel{
+  color:red;
+  font-size: 14px;
+  display: none;
+ }
+ @media screen and (max-width:500px){
+  .ri-menu-line{
+   display: inline;
+   font-size: 50px;
+  }
+ }
+</style>
+<body>
+ <nav>
+  <h1>sign up</h1>
+ </nav>
+ <div class="container">
+  <form>
+   <h2>sign up</h2>
+   <div class="fields-container">
+    <label for="firstname">First Name</label>
+    <input type="text" id="firstname">
+   </div>
+   <div class="fields-container">
+    <label for="lastname">Last Name</label>
+    <input type="text" id="lastname">
+   </div>
+   <div class="fields-container">
+    <label for="email">email</label>
+    <input type="text" id="email">
+   </div>
+   <div class="fields-container">
+    <label for="password">password</label>
+    <input type="text" id="password">
+   </div>
+   <div class="fields-container">
+    <label for="confirmpassword">confirm password</label>
+    <input type="text" id="confirmpassword">
+   </div>
+  </form>
+ </div>
+<script>
+  const firstnamefield = document.querySelector('#firstname');
+  const lastnamefield = document.querySelector('#lastname');
+  const emailfield = document.querySelector('#email');
+  const passwordfield = document.querySelector('#password');
+  const confirmpasswordfield = document.querySelector('#confirmpassword');
+  const form = document.querySelector('form');
+  
+  form.addEventListener('submit', function(event){
+    event.preventDefault();
+    
+    console.log(firstnamefield.value);
+    console.log(lastnamefield.value);
+    console.log(emailfield.value);
+    console.log(passwordfield.value);
+    console.log(confirmpasswordfield.value);
+  });
+</script>
+</body>
+</html>
